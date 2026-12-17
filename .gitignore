@@ -1,0 +1,6 @@
+.env.local
+__pycache__/
+*.pyc
+products/*/ready/
+products/*/src/
+products/*/*.jpg
